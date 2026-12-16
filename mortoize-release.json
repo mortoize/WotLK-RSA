@@ -2,8 +2,8 @@
   "schema": 1,
   "addon": "WotLK-RSA",
   "repository": "mortoize/WotLK-RSA",
-  "version": "2026.12.13-RC1",
-  "asset": "WotLK-RSA-Mortoize-2026.12.13-RC1.zip",
+  "version": "2026.12.16-Mortoize-RC1",
+  "asset": "WotLK-RSA-2026.12.16-Mortoize-RC1.zip",
   "roots": [
     "WotLK-RSA"
   ],
@@ -65,6 +65,6 @@
   "native_versions": {
     "WotLK-RSA": "v2.052"
   },
-  "expected_tests": 1,
+  "expected_tests": 2,
   "repository_layout": "single_root"
 }

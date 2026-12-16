@@ -72,7 +72,9 @@ def validate(files, config):
             assert dest.casefold() in spelling, (name, dest)
             actual = spelling[dest.casefold()]
             if actual.endswith(('.xml', '.toc')): pending.append(actual)
-    return dict(lua51_files_parsed=parsed, toc_xml_load_files_checked=len(seen))
+    from lua_compat import validate_lua
+    dual_engine=validate_lua(files)
+    return dict(lua51_files_parsed=parsed,toc_xml_load_files_checked=len(seen),dual_engine=dual_engine)
 
 
 def build():
